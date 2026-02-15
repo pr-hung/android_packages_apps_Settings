@@ -176,6 +176,7 @@ public final class BluetoothPermissionRequest extends BroadcastReceiver {
                         .setTicker(message)
                         .setContentText(message)
                         .setStyle(new Notification.BigTextStyle().bigText(message))
+                        .setStyle(new Notification.BigTextStyle().bigText(message))
                         .setSmallIcon(android.R.drawable.stat_sys_data_bluetooth)
                         .setAutoCancel(true)
                         .setPriority(Notification.PRIORITY_MAX)
